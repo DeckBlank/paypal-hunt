@@ -3,7 +3,10 @@ import Base from '../layouts/Base.astro';
 import InviteFlow from '../components/InviteFlow.tsx';
 ---
 
-<Base title="Invitación · PayPal Mafia Hunt">
+<Base
+  title="Te invitaron a un proyecto · PayPal Mafia Hunt"
+  description="Un amigo está armando su equipo fundador y quiere saber qué sabes hacer. Responde un quiz corto y descubre si te llaman."
+>
   <section class="stack narrow">
     <h1>Te invitaron 👑</h1>
     <InviteFlow client:only="preact" />

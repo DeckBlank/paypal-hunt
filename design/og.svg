@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><radialGradient id="g" cx="0.8" cy="0.2" r="0.9"><stop offset="0" stop-color="#1d2650"/><stop offset="1" stop-color="#0b1020"/></radialGradient></defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <g transform="translate(52 50) scale(0.42)"><path d="M96 300h320l-40-110-80 40-40-90-40 90-80-40z" fill="#f5c542"/><rect x="96" y="320" width="320" height="40" rx="12" fill="#f5c542"/></g>
+  <text x="90" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="84" font-weight="700" fill="#ffffff">PayPal Mafia <tspan fill="#f5c542">Hunt</tspan></text>
+  <text x="90" y="410" font-family="DejaVu Sans, Arial, sans-serif" font-size="40" fill="#c9cfe6">Arma tu mafia de fundadores con tus amigos.</text>
+  <text x="90" y="465" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" fill="#8e97bb">La IA te dice quién cubre cada rol de tu próximo negocio.</text>
+  <text x="90" y="570" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" fill="#6b7397">Proyecto independiente · sin relación con PayPal</text>
+</svg>
