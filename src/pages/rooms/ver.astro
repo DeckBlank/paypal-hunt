@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro';
+import RoomDashboard from '../../components/RoomDashboard.tsx';
+---
+
+<Base title="Mi proyecto · PayPal Mafia Hunt">
+  <section class="narrow">
+    <RoomDashboard client:only="preact" />
+  </section>
+</Base>

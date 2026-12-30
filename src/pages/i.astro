@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import InviteFlow from '../components/InviteFlow.tsx';
+---
+
+<Base title="Invitación · PayPal Mafia Hunt">
+  <section class="stack narrow">
+    <h1>Te invitaron 👑</h1>
+    <InviteFlow client:only="preact" />
+  </section>
+</Base>

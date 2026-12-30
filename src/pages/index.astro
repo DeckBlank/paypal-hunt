@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import HomeRedirect from '../components/HomeRedirect.tsx';
+---
+
+<Base>
+  <!-- Con sesión: oculta la landing antes de pintar para que no "parpadee" mientras redirige -->
+  <script is:inline>
+    if (sessionStorage.getItem('pmm.token')) document.documentElement.classList.add('authed');
+  </script>
+  <HomeRedirect client:only="preact" />
+  <p class="muted center-text authed-only">Cargando tus proyectos…</p>
+  <section class="hero stack center landing">
+    <h1>Arma tu <span class="gold">mafia</span> de fundadores</h1>
+    <p class="lead">
+      Así como la PayPal Mafia salió de un solo equipo, tu próxima empresa puede salir de tus amigos. Crea un proyecto,
+      di qué negocio quieres hacer y deja que un gurú de startups te diga quién te suma más.
+    </p>
+    <a href="/login" class="btn big">Empezar con Google</a>
+  </section>
+
+  <section class="steps landing">
+    <div class="card"><span class="num">1</span><h3>Tu proyecto</h3><p>"Quiero una importadora, soy contador." Pega tu API key de Gemini una sola vez y elige un secret.</p></div>
+    <div class="card"><span class="num">2</span><h3>Roles y quiz</h3><p>La IA propone los roles que necesita tu empresa y arma un quiz que no revela tu negocio.</p></div>
+    <div class="card"><span class="num">3</span><h3>Invita</h3><p>Comparte el link y el secret. Tus amigos responden el quiz sin saber de qué se trata.</p></div>
+    <div class="card"><span class="num">4</span><h3>Tu mafia</h3><p>Los evalúas con un clic: ranking de afinidad, quién cubre cada rol y qué te falta.</p></div>
+  </section>
+  <p class="muted small center-text landing">El perfil es opcional: complétalo si quieres que te conozcan mejor.</p>
+</Base>

@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewRoomForm from '../../components/NewRoomForm.tsx';
+---
+
+<Base title="Nuevo proyecto · PayPal Mafia Hunt">
+  <section class="stack narrow">
+    <h1>Nuevo proyecto</h1>
+    <NewRoomForm client:only="preact" />
+  </section>
+</Base>

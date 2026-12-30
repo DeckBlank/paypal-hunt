@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import ProfileWizard from '../components/ProfileWizard.tsx';
+---
+
+<Base title="Mi perfil · PayPal Mafia Hunt">
+  <section class="stack narrow">
+    <h1>Mi perfil</h1>
+    <p class="muted">
+      Es <strong>opcional</strong>, pero útil: completa información que el quiz de cada proyecto no pregunta (idiomas,
+      contactos, capital…) y sirve para todos los proyectos a los que te inviten. Responde el quiz y el gurú arma tu carta de
+      personaje fundador.
+    </p>
+    <ProfileWizard client:only="preact" />
+  </section>
+</Base>

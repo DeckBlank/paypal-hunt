@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import GoogleLogin from '../components/GoogleLogin.tsx';
+---
+
+<Base title="Entrar · PayPal Mafia Hunt">
+  <section class="stack center narrow">
+    <h1>Entrar</h1>
+    <p class="muted">Usamos tu cuenta de Google solo para identificarte.</p>
+    <GoogleLogin client:only="preact" />
+  </section>
+</Base>

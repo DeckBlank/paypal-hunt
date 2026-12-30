@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import MyRooms from '../../components/MyRooms.tsx';
+---
+
+<Base title="Mis proyectos · PayPal Mafia Hunt">
+  <section class="stack narrow">
+    <h1>Mis proyectos</h1>
+    <MyRooms client:only="preact" />
+  </section>
+</Base>
